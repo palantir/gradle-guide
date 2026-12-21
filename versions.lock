@@ -156,13 +156,13 @@ com.palantir.javaformat:palantir-java-format-jdk-bootstrap:2.87.0 (1 constraints
 
 com.palantir.javaformat:palantir-java-format-spi:2.87.0 (3 constraints: 2d407134)
 
-com.palantir.safe-logging:logger:3.22.0 (1 constraints: 39053f3b)
+com.palantir.safe-logging:logger:3.23.0 (1 constraints: 3a05423b)
 
-com.palantir.safe-logging:logger-slf4j:3.22.0 (1 constraints: 320e9150)
+com.palantir.safe-logging:logger-slf4j:3.23.0 (1 constraints: 330e9450)
 
-com.palantir.safe-logging:logger-spi:3.22.0 (2 constraints: 731e78b0)
+com.palantir.safe-logging:logger-spi:3.23.0 (2 constraints: 751eaeb0)
 
-com.palantir.safe-logging:safe-logging:3.22.0 (2 constraints: dc1dbd71)
+com.palantir.safe-logging:safe-logging:3.23.0 (2 constraints: de1df171)
 
 com.squareup.okhttp3:okhttp:4.12.0 (1 constraints: f6093eb3)
 
